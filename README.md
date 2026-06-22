@@ -161,5 +161,5 @@ mesma pasta do `.tex` (disponíveis no template oficial do SIMPROIN).
 | Nome | E-mail |
 |------|--------|
 | [Vitor Leonardo Oliveira Aguiar] | vitoraguiar@alunos.utfpr.edu.br |
-| [Luigi] | @alunos.utfpr.edu.br |
-| [Cleiton] | @alunos.utfpr.edu.br |
+| [Luigi Marc¸on Leite] | luigileite@alunos.utfpr.edu.br |
+| [Cleiton Verissimo Gonzaga Junior] | juniorc.2006@alunos.utfpr.edu.br |
