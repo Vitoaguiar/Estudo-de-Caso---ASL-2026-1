@@ -160,7 +160,6 @@ mesma pasta do `.tex` (disponíveis no template oficial do SIMPROIN).
 
 | Nome | E-mail |
 |------|--------|
-| [Nome Integrante 1] | email@ifpr.edu.br |
-| [Nome Integrante 2] | email@ifpr.edu.br |
-| [Nome Integrante 3] | email@ifpr.edu.br |
-| [Nome Integrante 4] | email@ifpr.edu.br |
+| [Vitor Leonardo Oliveira Aguiar] | vitoraguiar@alunos.utfpr.edu.br |
+| [Luigi] | @alunos.utfpr.edu.br |
+| [Cleiton] | @alunos.utfpr.edu.br |
